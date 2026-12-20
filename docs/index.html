@@ -3,8 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Quick Music — Discordの通話を音楽と映像で楽しくするBot。" />
-  <title>Quick Music — Discord Music Bot</title>
+  <meta name="description" content="QuickMusicはDiscordで音楽と映像を楽しめる音楽Bot。覚えるコマンドは/panelひとつだけ。ボタンを押すだけで再生・キュー・音量・映像を操作できます。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="QuickMusic" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:title" content="QuickMusic — Discord音楽Bot | /panelひとつで音楽と映像を楽しむ" />
+  <meta property="og:description" content="QuickMusicはDiscordで音楽と映像を楽しめる音楽Bot。覚えるコマンドは/panelひとつだけ。ボタンを押すだけで再生・キュー・音量・映像を操作できます。" />
+  <meta property="og:url" content="https://yukiisuke0050d.github.io/Quick-Music-bot/" />
+  <meta property="og:image" content="https://yukiisuke0050d.github.io/Quick-Music-bot/assets/quick-music-icon.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="QuickMusic — Discord音楽Bot" />
+  <meta name="twitter:description" content="Discordで音楽と映像を楽しめる音楽Bot。覚えるコマンドは/panelひとつだけ。" />
+  <meta name="twitter:image" content="https://yukiisuke0050d.github.io/Quick-Music-bot/assets/quick-music-icon.png" />
+  <link rel="canonical" href="https://yukiisuke0050d.github.io/Quick-Music-bot/" />
+  <title>QuickMusic — Discord音楽Bot | /panelひとつで音楽と映像を楽しむ</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "QuickMusic",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Discord",
+    "description": "Discordで音楽と映像を楽しめる音楽Bot。覚えるコマンドは/panelひとつだけ。",
+    "url": "https://yukiisuke0050d.github.io/Quick-Music-bot/",
+    "author": {"@type": "Person", "name": "YUKIISUKE0050"},
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}
+  }
+  </script>
   <link rel="icon" type="image/png" href="assets/quick-music-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,7 +40,7 @@
   <div class="noise"></div>
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Quick Music ホーム"><span class="brand-mark"><span></span><span></span><span></span></span><span>QUICK MUSIC</span></a>
-    <nav class="nav-links" aria-label="メインナビゲーション"><a href="#features">機能</a><a href="#commands">コマンド</a><a href="#about">概要</a><a href="#support">サポート</a></nav>
+    <nav class="nav-links" aria-label="メインナビゲーション"><a href="#features">機能</a><a href="#commands">コマンド</a><a href="#interview">インタビュー</a><a href="#about">概要</a><a href="#support">サポート</a></nav>
     <a class="button button-small button-outline" href="https://discord.com/oauth2/authorize?client_id=1566007867042168852&permissions=35323995615040&integration_type=0&scope=bot" target="_blank" rel="noreferrer">Botを招待 <span>↗</span></a>
     <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false">☰</button>
   </header>
@@ -30,6 +55,8 @@
     <section id="features" class="section-wrap features-section"><div class="section-heading"><div><span class="section-kicker">WHY QUICK MUSIC</span><h2>通話の時間を、<br /><em>もっと自由に。</em></h2></div><p>音楽を流して、映像を見て、<br />いつもの通話を盛り上げよう。</p></div><div class="feature-grid"><article class="feature-card feature-main"><div class="feature-icon icon-wave">〰</div><span class="card-number">01</span><h3>音楽を楽しむ</h3><p>ボイスチャンネルで好きな音楽を再生。みんなで同じ曲を聴いて、サーバーを盛り上げよう。</p><div class="mini-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article><article class="feature-card"><div class="feature-icon icon-queue">▣</div><span class="card-number">02</span><h3>映像も一緒に</h3><p>音楽だけじゃない。映像も一緒に楽しめるから、通話の過ごし方がもっと広がります。</p><a href="#commands" class="card-link">使い方を見る →</a></article><article class="feature-card feature-dark"><div class="feature-icon icon-bolt">ϟ</div><span class="card-number">03</span><h3>すぐに使える</h3><p>招待して、ボイスチャンネルでコマンドを入力するだけ。難しい設定は必要ありません。</p><div class="code-chip">/play &nbsp; good vibes</div></article></div></section>
 
     <section id="commands" class="commands-section"><div class="section-wrap command-layout"><div class="command-intro"><span class="section-kicker">COMMAND PANEL</span><h2>覚えるのは、<br /><em>たった一個。</em></h2><p><code>/panel</code>を入力するだけ。表示されたパネルから、再生・停止・キュー・音量・映像まで全部操作できます。</p><a class="button button-primary" href="https://github.com/YUKIISUKE0050d/Quick-Music-bot" target="_blank" rel="noreferrer">GitHubを見る <span>↗</span></a></div><div class="command-list"><div class="command-row"><code>/panel</code><span>操作パネルを表示する</span><b>↗</b></div><div class="command-row"><span class="panel-label">パネル操作</span><span>曲・リスト追加 / 再生・一時停止 / 次の曲</span><b>＋</b></div><div class="command-row"><span class="panel-label">再生管理</span><span>停止 / キュー一覧 / シャッフル / リプレイ</span><b>↗</b></div><div class="command-row"><span class="panel-label">音量・映像</span><span>音量− / 音量＋ / 映像を見る（Web）</span><b>↗</b></div></div></div></section>
+
+    <section id="interview" class="section-wrap interview-section"><div class="section-heading"><div><span class="section-kicker">DEVELOPER INTERVIEW</span><h2>開発者インタビュー</h2></div><p>QuickMusicを作った理由、/panelへのこだわり、<br />これからのこと。開発者に聞きました。</p></div><div class="interview-list"><article class="interview-item"><h3>QuickMusicとは？</h3><p>QuickMusicは、Discordで音楽や映像をもっと手軽に楽しむために開発されたBotです。名前の由来は「Quickly（素早く）」と「Music（音楽）」を組み合わせたもの。名前の通り、聴きたい音楽を素早く、簡単に楽しめることを目指しています。</p></article><article class="interview-item"><h3>なぜQuickMusicを開発したのか？</h3><p>もっとシンプルで、使いやすく、便利な音楽Botが欲しいと思ったことが開発のきっかけです。Discordの音楽Botは便利な反面、操作が複雑だったり、多くのコマンドを覚える必要があったりすることがあります。そこで、誰でも直感的に使える、シンプルな音楽Botを目指してQuickMusicを開発しました。</p></article><article class="interview-item"><h3>なぜ「/panel」という操作方式を採用したのか？</h3><p>コマンドを入力するだけではなく、ボタンを押すだけで操作できるようにしたかったからです。すべての操作でコマンドを覚える必要はありません。パネル上のボタンから直感的に操作できることで、初めてQuickMusicを使う人でも迷わず利用できることを目指しています。</p></article><article class="interview-item"><h3>QuickMusicの一番の特徴は？</h3><p>覚えるコマンドが一つだけであることです。基本となる「/panel」を実行すれば、そこから様々な機能を利用できます。複雑なコマンドをいくつも覚える必要はなく、ボタンを押すだけで操作できる。このシンプルさこそがQuickMusicの大きな特徴です。</p></article><article class="interview-item"><h3>なぜ音楽と映像を一つのBotにまとめたのか？</h3><p>音楽だけでなく、みんなで映画などを同時視聴して盛り上がれる場所も作りたいと思ったからです。音楽を楽しむだけでなく、映像も共有することで、Discordで過ごす時間をもっと楽しくしたいと考えています。QuickMusicは、単なる音楽再生Botにとどまらないサービスを目指しています。</p></article><article class="interview-item"><h3>開発で苦労したことは？</h3><p>QuickMusicの開発には、主にAIを活用したバイブコーディングという開発手法を取り入れています。そのため、コードを書くこと自体よりも、外部ソフトウェアやライブラリ同士の相性調整、実際に動作させながら問題を見つけて修正するデバッグ作業に苦労しています。AIを活用しながらも、実際の動作確認や調整を重ねてQuickMusicを開発しています。</p></article><article class="interview-item"><h3>今後QuickMusicで実現したいことは？</h3><p>一番の目標は、より多くの皆さんにQuickMusicを使ってもらうことです。便利で使いやすいBotとして、多くのDiscordコミュニティに知ってもらい、実際に使ってもらえる存在になりたいと考えています。一人でも多くの人に、QuickMusicの便利さと楽しさを届けることが今後の目標です。</p></article></div></section>
 
     <section id="about" class="section-wrap faq-section"><div class="section-heading"><div><span class="section-kicker">GOOD TO KNOW</span><h2>安心して、<br />使えるBot。</h2></div><p>利用規約とプライバシーポリシーを<br />公開しています。</p></div><div class="faq-list"><details open><summary>取得するデータについて <span>＋</span></summary><p>コマンド実行に必要なユーザーID・ユーザー名・サーバーID・チャンネルIDのみ、一時的なログとして取得します。メッセージ内容やその他の個人情報は取得しません。</p></details><details><summary>データは保存されますか？ <span>＋</span></summary><p>データベースへの永続保存は行いません。Botが再起動・停止した時点で一時ログは自動的に消去されます。</p></details><details><summary>不具合を見つけたら？ <span>＋</span></summary><p>GitHubのIssuesから報告してください。パスワード、トークン、個人情報は投稿しないでください。</p></details></div></section>
 
